@@ -1,5 +1,12 @@
 # NEXT
 
+## 2026-12-12 (scheduled run): project write-up
+
+- **Built:** `docs/BRIEF.md` ("Coursework in Brief", At a glance first) and `docs/WRITEUP.md` (technical write-up) on branch `docs/writeup-2026-12-11`, cut from `main` 9f1a341. Docs only.
+- **Decided:** D-74 (file names chosen without the countersign reference, which returned 403; CLOSEOUT.md and the private exec brief kept; week-three answer marked not measured; model-fit check not askable unattended).
+- **Left open:** Shane reviews and merges the draft PR; rename files if countersign's names differ. Not verified: test counts on current `main`, the private exec brief's contents.
+- **Gate:** no markdown lint script exists; diff is 4 markdown files only. CI: pending at push, result in the PR body.
+
 ## ▶ Nothing queued
 
 **2026-11-09: upgraded to foundation v1.6.2** (branch `foundation-v1.6.2`). No migration. CI enforce leg takes the template's DB-name lines (F-14); `tests/unit/foundation-tools.test.ts` module-guard assertion relaxed for a clone that removed billing (F-17). Gate: typecheck, lint, 415 unit pass / 32 skipped, drift clean, build:test ok, audit 0.
